@@ -1,2 +1,2 @@
-# jenny-novel
-An app for writers
+JennyNovel - 
+Story Publishing Platform
